@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Lord-Rahul/leetcode/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/Lord-Rahul/leetcode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/Lord-Rahul/leetcode/tree/master/0057-insert-interval) |
+| [0066-plus-one](https://github.com/Lord-Rahul/leetcode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Lord-Rahul/leetcode/tree/master/0075-sort-colors) |
 | [0090-subsets-ii](https://github.com/Lord-Rahul/leetcode/tree/master/0090-subsets-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Lord-Rahul/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Lord-Rahul/leetcode/tree/master/0002-add-two-numbers) |
 | [0062-unique-paths](https://github.com/Lord-Rahul/leetcode/tree/master/0062-unique-paths) |
+| [0066-plus-one](https://github.com/Lord-Rahul/leetcode/tree/master/0066-plus-one) |
 | [0202-happy-number](https://github.com/Lord-Rahul/leetcode/tree/master/0202-happy-number) |
 | [0523-continuous-subarray-sum](https://github.com/Lord-Rahul/leetcode/tree/master/0523-continuous-subarray-sum) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Lord-Rahul/leetcode/tree/master/1248-count-number-of-nice-subarrays) |
